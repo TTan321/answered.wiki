@@ -1,1 +1,1 @@
-![quora-db-schema](https://user-images.githubusercontent.com/104934632/199606428-d7ca03c6-0ab0-45ab-a54d-5927c30f3ef1.PNG)
+![quora-db-schema](https://user-images.githubusercontent.com/104934632/199623176-8d5c6efb-759b-4838-95ab-5d35d15ed999.PNG)
