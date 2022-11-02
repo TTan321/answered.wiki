@@ -14,5 +14,6 @@
 ![quora-questiondetails](https://user-images.githubusercontent.com/104934632/199618105-9bbe9be6-c146-49ea-9ff2-b7de7d37581f.PNG)
 
 ## Adding an answer
-![quora-addcomment](https://user-images.githubusercontent.com/104934632/199618134-aa8aef17-d508-4a2f-b6d3-a50c12976601.PNG)
+![quora-answerquestion](https://user-images.githubusercontent.com/104934632/199618491-6fe8d669-76cb-4fb4-99ff-b58003420421.PNG)
+
 
