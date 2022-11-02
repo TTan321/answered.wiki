@@ -6,7 +6,7 @@
 * Users have the ability to make changes to their questions after posting.
 * Users can delete their questions after posting. 
 
-## Comments
+## Answers
 * Users can answer questions that have been posted.
 * All answers are displayed on their respective questions' post.
 * Answers can be changed by the user who posted the answer. 
