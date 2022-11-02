@@ -24,5 +24,5 @@
 * Users can filter similar questions already posted to the website.
 
 ## Likes
-* Users can like answers posted to questions.
+* Users can like posted questions.
 * Users can unlike a post they have liked before.
